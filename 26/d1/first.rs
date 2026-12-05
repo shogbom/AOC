@@ -2,7 +2,7 @@ use std::fs;
 use std::collections;
 
 fn main(){
-    let file = fs::read_to_string("data.txt")
+    let file = fs::read_to_string("data")
         .expect("no such file"); 
     let lines = file.lines();
     
